@@ -116,3 +116,9 @@ Keep it separate from `rgallardomc-ui/Entropy-Game`, which is a visual reference
 - Report, direct observations, verified prescribed support and actually obtained reassessments remain distinct. Camera movement and decorative breathing never measure findings or change physiology. HELP remains available immediately.
 - Optional device narration accompanies persistent text; support pause, reduced motion, keyboard focus and at least 44px controls. Reading slowly must not cause deterioration.
 - This first story reuses Evelyn's authored case. GI-bleed, neuro, oxygen/RSI escalation and longer shift branches need separate reviewed scenarios; do not infer universal treatment ladders from the reference video.
+
+## Guided bedside / v0.8.1 — Rafael's phone feedback
+
+- Rafael found v0.8's inspection menus too click-heavy and device narration silent. Keep one preceptor question at a time, five meaningful decisions, and automatic presentation of the explicitly selected assessment/recheck bundles.
+- `story-guide.js` wraps the unchanged story engine/save format. Montage snapshots are already-obtained findings; timers, skip, sound and camera controls never perform clinical actions. Pause/cancellation retain all acquired work.
+- Bundled MP3 narration replaces device-only speech. Unlock sound through the start gesture, handle playback failure visibly, retain a quiet option and volume control. Do not equate desktop media progression with audible output on Rafael's iPhone.
