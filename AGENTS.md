@@ -127,3 +127,11 @@ Keep it separate from `rgallardomc-ui/Entropy-Game`, which is a visual reference
 
 - Rafael explicitly rejected arrows and walking again. All historical entry hashes now open the guided case. Remove old-mode links from story pause/completion; preserve legacy source and saves as archived material, without exposing movement in the active product.
 - Choices are spoken answers to one preceptor question, with no navigation arrow icons. Use the scene to present consequences automatically; do not add station selection or exploration back.
+
+## Preceptor app / v0.9 prototype
+
+- Rafael approved a native Expo prototype: first-year learning with a supportive preceptor, chat replies, animated visual explanations and intercepted mistakes. Mobile source lives in `mobile/`; preserve deployed `dist/` and all previous saves.
+- Start with one original Quick Tip. No walking, recreated social-media UI, copied narration, unreviewed year-long curriculum or implied HCA affiliation.
+- Wrong answers remain proposed choices: explain why and allow a local retry before any unsafe action. Prototype state tracks learning only.
+- Root owns integration; clinical/source, engine and QA agents have disjoint ownership. Run root tests plus Expo web/iOS bundle exports; viewport tests do not prove native iPhone behavior or sound.
+- Saved Expo preview publication is pending explicit approval after automatic review blocked sending source to Expo Snack. Do not retry or bypass that restriction without approval.
