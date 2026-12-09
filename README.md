@@ -1,12 +1,8 @@
 # SHIFT: ICU
 
-A retro nursing simulation created by **Rafael Gallardo, RN**.
+A nursing game created by **Rafael Gallardo, RN**. The v0.8 candidate opens with a cinematic bedside story: hear report, choose what to inspect, see the camera focus on Evelyn or equipment, decide the priority, verify prescribed support and obtain the response. The patient stays visible; no movement or nested inspection menus are needed. Optional device narration, pause, reduced motion and a separate story save are included.
 
-The primary experience is now **Pocket Bedside: Pressure Drop**, a phone-first
-portrait game with floating touch-drag movement and hands-on nursing mini-games.
-One older patient needs assessment, prescribed hemodynamic support and ordered
-A-line monitoring. The earlier hospital, focused cases and rhythm demo remain
-available under Other modes. Existing browser notes are preserved.
+**Release status:** v0.8 is implemented locally; publication requires GitHub write access/sign-in. The last verified deployed version is v0.7. See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. The physical A-line episode remains at `#pocket`; older hospital and rhythm modes and their saves remain available.
 
 ## Source and deployment status
 
@@ -141,7 +137,7 @@ No installation or build step is required. Use Node.js 22 or newer for tests:
 npm test
 ```
 
-The release has **142 passing automated checks**, including the prior focused
+The release has **155 passing automated checks**, including the prior focused
 cases, all floor response / handoff paths, specialty boundaries, randomized room
 assignments, admissions, supplies / procedure gates, recurring deadlines, specimen
 chronology, TOF readiness, persistence and walkable routes.
