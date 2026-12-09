@@ -8,3 +8,5 @@ body.story-mode{margin:0;background:#08131d;color:#eef0e8;overflow:hidden}body.s
 @media(max-height:690px){.s-conversation .s-context{font-size:10px;line-height:1.25;margin:3px 0}.s-montage .s-conversation h1{font-size:15px}.s-welcome h2{font-size:30px}.s-pause{padding:12px 22px}.s-pause .s-scope{font-size:9px;margin:4px 0}.s-volume{margin:5px 0}}
 
 .s-volume input{margin:0}
+
+.s-choices>button{grid-template-columns:18px 1fr}.s-speaker button{font-size:11px;width:52px}.s-choice-num{font-size:12px;font-weight:600}

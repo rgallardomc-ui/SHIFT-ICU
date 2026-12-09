@@ -1,4 +1,4 @@
-import {createStoryGame} from './story-game.js?v=0.8.1';
+import {createStoryGame} from './story-game.js?v=0.8.2';
 import {createPocketGame} from './pocket-game.js?v=0.7.0';
 import {createQuickGame} from './quick-shift.js?v=0.5.0';
 import {createControllerInput} from './controller-input.js?v=0.5.0';
@@ -17,7 +17,7 @@ let screen='hub',podId='delta',caseId=null,tab='brief',frame=0,toastTimer,active
 let mapPlayer={x:480,y:260},pressed=new Set();
 const app=$('#app');
 let floorGame=null,quickGame=null,hubInput=null,pocketGame=null,storyGame=null;
-function openStory(){stopSpeech();cancelAnimationFrame(frame);pressed.clear();floorGame?.destroy();floorGame=null;quickGame?.destroy();quickGame=null;pocketGame?.destroy();pocketGame=null;storyGame?.destroy();screen='story';caseId=null;storyGame=createStoryGame({app,onExit:()=>{storyGame=null;screen='hub';render(false);},onPractice:openPocket});window.scrollTo(0,0);}
+function openStory(){stopSpeech();cancelAnimationFrame(frame);pressed.clear();floorGame?.destroy();floorGame=null;quickGame?.destroy();quickGame=null;pocketGame?.destroy();pocketGame=null;storyGame?.destroy();screen='story';caseId=null;storyGame=createStoryGame({app});window.scrollTo(0,0);}
 function openPocket(){storyGame?.destroy();storyGame=null;stopSpeech();cancelAnimationFrame(frame);pressed.clear();floorGame?.destroy();floorGame=null;quickGame?.destroy();quickGame=null;pocketGame?.destroy();screen='pocket';caseId=null;pocketGame=createPocketGame({app,onExit:()=>{pocketGame=null;screen='hub';render(false);hubInput?.focusPrimary();}});window.scrollTo(0,0);}
 function openQuick(){storyGame?.destroy();storyGame=null;pocketGame?.destroy();pocketGame=null;stopSpeech();cancelAnimationFrame(frame);pressed.clear();floorGame?.destroy();floorGame=null;quickGame?.destroy();screen='quick';caseId=null;quickGame=createQuickGame({app,onExit:()=>{quickGame=null;screen='hub';render(false);hubInput?.focusPrimary();}});window.scrollTo(0,0);}
 function openShift(id='delta'){storyGame?.destroy();storyGame=null;pocketGame?.destroy();pocketGame=null;quickGame?.destroy();quickGame=null;stopSpeech();cancelAnimationFrame(frame);pressed.clear();floorGame?.destroy();screen='shift';caseId=null;floorGame=createShiftGame({app,onExit:()=>{floorGame=null;screen='hub';render(false);}});floorGame.start(id);window.scrollTo(0,0);}
@@ -126,7 +126,6 @@ function initMap(){const canvas=$('#hospitalMap'),ctx=canvas.getContext('2d');if
  function draw(ts){const dt=Math.min((ts-prev)/1000||0,.04);prev=ts;const speed=180*dt;let dx=(pressed.has('right')?1:0)-(pressed.has('left')?1:0),dy=(pressed.has('down')?1:0)-(pressed.has('up')?1:0);if(dx&&dy){dx*=.707;dy*=.707;}mapPlayer.x=Math.max(22,Math.min(938,mapPlayer.x+dx*speed));mapPlayer.y=Math.max(220,Math.min(298,mapPlayer.y+dy*speed));rect(0,0,960,520,'#101f2a');rect(0,219,960,83,'#344752');for(let x=0;x<960;x+=32)for(let y=221;y<300;y+=26)rect(x+1,y+1,30,24,'#3a4e58');rect(474,20,12,480,'#334957');room(34,31,PODS[0],ts);room(514,31,PODS[1],ts);room(34,307,PODS[2],ts);room(514,307,PODS[3],ts);rect(426,237,108,40,'#1b303d');rect(430,241,100,32,'#5a7f7e');ctx.fillStyle='#c0d7cf';ctx.font='bold 10px monospace';ctx.fillText('NURSES’',454,252);ctx.fillText('STATION',454,266);const px=Math.round(mapPlayer.x),py=Math.round(mapPlayer.y)+(reduced?0:Math.sin(ts/200)*1.2);ctx.fillStyle='#07131a66';ctx.fillRect(px-11,py+13,26,5);rect(px-6,py-21,16,6,'#403536');rect(px-7,py-15,18,14,'#d5a27c');rect(px-10,py-2,24,17,'#aaa4ee');rect(px-3,py-2,10,5,'#68689a');rect(px-13,py+2,4,12,'#d5a27c');rect(px+14,py+2,4,12,'#d5a27c');rect(px-7,py+15,7,8,'#091725');rect(px+5,py+15,7,8,'#091725');rect(px+8,py+3,4,6,'#f3f0df');if(!reduced){const pulse=.5+.5*Math.sin(ts/500);ctx.fillStyle=`rgba(118,213,186,${.15+pulse*.2})`;ctx.fillRect(px-8,py-33,19,3);}frame=requestAnimationFrame(draw);}
  frame=requestAnimationFrame(draw);
 }
-render(false);
-hubInput=createControllerInput({keyboard:false,getScope:()=>screen==='hub'?($('#modal').open?$('#modal'):app):null,getMode:()=> 'menu',onBack:()=>{if($('#modal').open)$('#modal').close();}});
-if(location.hash==='#hospital')hubInput.focusPrimary();else if(location.hash==='#rhythm')openQuick();else if(location.hash==='#pocket')openPocket();else openStory();
+// All historical bookmarks now enter the situation-led case. Legacy source and saves remain archived.
+openStory();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register(new URL('./phone-sw.js',import.meta.url),{scope:'./'}).catch(()=>{});
