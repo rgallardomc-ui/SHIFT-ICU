@@ -1,8 +1,8 @@
 # SHIFT: ICU
 
-A nursing game created by **Rafael Gallardo, RN**. The v0.8 candidate opens with a cinematic bedside story: hear report, choose what to inspect, see the camera focus on Evelyn or equipment, decide the priority, verify prescribed support and obtain the response. The patient stays visible; no movement or nested inspection menus are needed. Optional device narration, pause, reduced motion and a separate story save are included.
+A nursing game created by **Rafael Gallardo, RN**. Version 0.8 opens with a cinematic bedside story: hear report, choose what to inspect, see the camera focus on Evelyn or equipment, decide the priority, verify prescribed support and obtain the response. The patient stays visible; no movement or nested inspection menus are needed. Optional device narration, pause, reduced motion and a separate story save are included.
 
-**Release status:** v0.8 is implemented locally; publication requires GitHub write access/sign-in. The last verified deployed version is v0.7. See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. The physical A-line episode remains at `#pocket`; older hospital and rhythm modes and their saves remain available.
+**Release status:** v0.8 is deployed and verified. [Play the cinematic bedside encounter](https://rgallardomc-ui.github.io/SHIFT-ICU/?v=0.8.0#story). See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. The physical A-line episode remains at `#pocket`; older hospital and rhythm modes and their saves remain available.
 
 ## Source and deployment status
 
