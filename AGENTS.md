@@ -107,3 +107,12 @@ Keep it separate from `rgallardomc-ui/Entropy-Game`, which is a visual reference
   reassessment precede completion. Preserve historical urine and pending care.
 - Home-screen/PWA cache scope must remain within this repository; never delete
   another project’s cache. Keep local phone-check.html fixture ignored/unpublished.
+
+## Cinematic bedside / v0.8 — December 9 direction
+
+- Rafael superseded movement-first entry: the default and `#story` are now a one-screen decision encounter. No walking or controller navigation in this mode. Preserve `#pocket`, `#hospital`, `#rhythm` and earlier saves as separate experiences.
+- `story-engine.js` owns authored state; `story-game.js` / `.css` own camera, room, dialogue and choices. Save key: `shift-icu-story-v1`.
+- Show two to four clear options with automatic camera transitions; keep the patient and essential readings visible. No nested inspection menus or repeated Continue cards.
+- Report, direct observations, verified prescribed support and actually obtained reassessments remain distinct. Camera movement and decorative breathing never measure findings or change physiology. HELP remains available immediately.
+- Optional device narration accompanies persistent text; support pause, reduced motion, keyboard focus and at least 44px controls. Reading slowly must not cause deterioration.
+- This first story reuses Evelyn's authored case. GI-bleed, neuro, oxygen/RSI escalation and longer shift branches need separate reviewed scenarios; do not infer universal treatment ladders from the reference video.
