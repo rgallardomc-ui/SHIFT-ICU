@@ -1,4 +1,4 @@
-import {createStoryGame} from './story-game.js?v=0.8.0';
+import {createStoryGame} from './story-game.js?v=0.8.1';
 import {createPocketGame} from './pocket-game.js?v=0.7.0';
 import {createQuickGame} from './quick-shift.js?v=0.5.0';
 import {createControllerInput} from './controller-input.js?v=0.5.0';
