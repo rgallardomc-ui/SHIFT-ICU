@@ -2,7 +2,17 @@
 
 By Rafael Gallardo, RN. Updated December 9, 2026.
 
-## Current iteration — guided bedside / v0.8.1
+## Current iteration — situation-only entry / v0.8.2
+
+**User direction:** no arrows, walking or station navigation. Walk through quick case questions together, guided by the situation.
+
+**Implemented:** every entry hash now opens the guided case, including historical Pocket/hospital/rhythm bookmarks. No initial hub render, story-to-walking links, choice-arrow icons or triangular Listen icon. Answers use spoken phrasing and A/B/C labels. One question remains visible; acquired findings are presented through automatic close-ups. Clinical engine, bundled voice, HELP, pause/retry and all saves are preserved. Historical source remains archived.
+
+**Tested:** 173/173 automated checks pass. Independent QA passed all historical/default entry routes, full 320×568 completion/replay, pause controls, no overflow, 44px targets and no walking/arrow UI. Changed-module syntax checks pass. See [playtest](team/situation-only-playtest.md). Final release verification pending. Root owns integration/publication; QA agent owns independent route/flow review. No new clinical recommendations or scenarios. Entropy Quest untouched.
+
+**Publication:** pending; live baseline remains v0.8.1 until a successful Pages run and deployed-file verification.
+
+## Prior iteration — guided bedside / v0.8.1
 
 **User feedback:** v0.8 felt unsmooth and required too many inspection clicks; device voice was inaudible on Rafael's phone. This iteration replaces navigation choices with short preceptor questions and five meaningful decisions. Explicit assessment/recheck choices obtain the named checks; automatic close-up montages present those findings. HELP, local retry, medication checks, historical urine, earlier modes and saves remain intact.
 
