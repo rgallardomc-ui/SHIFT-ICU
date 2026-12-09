@@ -2,7 +2,7 @@
 
 A nursing game created by **Rafael Gallardo, RN**. Version 0.8.2 guides you through five decisions with a preceptor, automatic assessment close-ups and bundled narration. It opens with a cinematic bedside story: hear report, answer a short question, see the camera focus on Evelyn or equipment, decide the priority, verify prescribed support and obtain the response. The patient stays visible; no movement or nested inspection menus are needed. A sound-start gesture, volume control, quiet option, pause, reduced motion and separate story save are included.
 
-**Release status:** v0.8.2 is implemented; publication verification pending. [Play the cinematic bedside encounter](https://rgallardomc-ui.github.io/SHIFT-ICU/?v=0.8.2#story). See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. Every entry link, including old mode bookmarks, now opens the guided case. Walking-mode links and arrow icons are removed. Earlier source and saves are archived and retained.
+**Release status:** v0.8.2 is deployed and verified. [Play the cinematic bedside encounter](https://rgallardomc-ui.github.io/SHIFT-ICU/?v=0.8.2#story). See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. Every entry link, including old mode bookmarks, now opens the guided case. Walking-mode links and arrow icons are removed. Earlier source and saves are archived and retained.
 
 ## Source and deployment status
 
