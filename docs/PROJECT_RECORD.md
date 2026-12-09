@@ -1,8 +1,22 @@
 # SHIFT: ICU — phone-first pocket bedside
 
-By Rafael Gallardo, RN. Updated October 28, 2026.
+By Rafael Gallardo, RN. Updated December 9, 2026.
 
-## Current iteration — physical A-line / v0.7.0
+## Current iteration — cinematic bedside / v0.8.0
+
+**Implemented locally:** first complete decision encounter on `cinematic-shift-v0.8`, based on fresh main `4288d0f306330b368d3405c9642f6e11841f14c8`. Default / `#story` entry uses original animated bedside art, clear choices, camera close-ups, dialogue and optional device narration. Report focus and assessment order are selectable; local corrective responses retain progress. No locomotion, hidden nested inspection panels, idle-time physiology or speed score.
+
+**Scope:** Evelyn's existing suspected-sepsis case, report through ongoing-care handoff. Explicit prescription/access facts remain visible before the bundled verification/start action. Patient and pressure rechecks are separately obtained; prior-hour urine remains unchanged. The room animation is illustrative. The first slice does not add GI-bleed/neuro/RSI cases or a multi-patient shift. Existing physical A-line and historical modes/saves remain separate.
+
+**Tested:** 155/155 automated checks (142 prior + 13 story); all browser modules pass syntax checks. Clinical/source reviewer found no remaining content/state-sequence blocker; [review](team/story-clinical.md). Independent browser QA completed the encounter at 390×844 and 320×568, including incorrect-choice retries, separately obtained rechecks, pause/reload, finish/replay and legacy mode/save smoke. Both viewport client/scroll dimensions match; tested controls are at least 44px. Final SVG icon/pause/action checks passed; [playtest report](team/story-playtest.md).
+
+**Publication blocked:** GitHub connector create-branch returned 403; Git push has no authenticated username; browser is signed out. No source upload, PR, merge or Pages deployment of v0.8 has occurred. v0.7 remains the last verified live release. The tested candidate is ready for publication. Authenticate GitHub, publish the exact tree through a PR, dispatch `pages.yml` on main and verify live assets.
+
+**Owners:** root—original scene art, UI/camera/narration, app/cache integration and release; engine subagent—pure story state/tests; clinical subagent—source/implementation review; QA subagent—independent browser playtest. All three agent assignments are complete; no background agent work remains.
+
+**Next acceptance:** Rafael's phone pass for clarity, camera feel and narration. Then deepen one encounter's meaningful branches before expanding patient types. Physical-device Safari/PWA/offline and voice quality remain unverified; source checks are not clinical validation. Entropy Quest is untouched.
+
+## Prior iteration — physical A-line / v0.7.0
 
 **Implemented and merged:** v0.7.0 through [PR #5](https://github.com/rgallardomc-ui/SHIFT-ICU/pull/5), merge/game commit `a36e40a507952081c48e885e046c78ce46b08cca`, based on freshly retrieved main `5181f92a5b6f1cdb700f58db11ebd357b30bc9fe`. Existing GitHub Pages remains the only hosting target. No Entropy Quest source, data or cache was accessed or changed.
 
