@@ -1,0 +1,75 @@
+{
+  "description": "Synthetic narration of the on-screen preceptor questions. Generated with Runway, Leslie preset, Eleven v4 Turbo, December 9 2026. No real clinician is represented.",
+  "clips": [
+    {
+      "phase": "report",
+      "taskId": "fab62675-8160-435e-9c90-5927634e79c7",
+      "prompt": "Evelyn is harder to wake. What do we do first?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 3.44
+      }
+    },
+    {
+      "phase": "observe",
+      "taskId": "bda70679-284f-4f15-bcd8-fa7621e54da1",
+      "prompt": "We have some findings. What should we check next?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 3.12
+      }
+    },
+    {
+      "phase": "decision",
+      "taskId": "a7109b22-7e90-4da6-8dad-b04ffa0f6de1",
+      "prompt": "Repeat MAP 54, drowsy, cool hands. What matters most now?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 6.96
+      }
+    },
+    {
+      "phase": "response",
+      "taskId": "9f9659ee-00f9-4892-b411-5374bac869f4",
+      "prompt": "Before we start, what needs to match?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 2.88
+      }
+    },
+    {
+      "phase": "reassess",
+      "taskId": "045e83d3-f7da-41fd-82ff-4ae1d41b2998",
+      "prompt": "Support is running. How do we know how she is doing?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 3.68
+      }
+    },
+    {
+      "phase": "handoff",
+      "taskId": "f697c45a-3a2a-4e9d-9bf5-4d8cc83851ea",
+      "prompt": "MAP 66. Can we call this resolved?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 3.6
+      }
+    },
+    {
+      "phase": "complete",
+      "taskId": "3c7a93a8-c262-40c2-9253-0ec83db0ec99",
+      "prompt": "What continues after handoff?",
+      "meta": {
+        "modelId": "eleven_v4_turbo",
+        "modelLabel": "Eleven v4 Turbo",
+        "durationSeconds": 2.32
+      }
+    }
+  ]
+}

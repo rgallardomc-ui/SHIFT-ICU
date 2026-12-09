@@ -2,7 +2,19 @@
 
 By Rafael Gallardo, RN. Updated December 9, 2026.
 
-## Current iteration — cinematic bedside / v0.8.0
+## Current iteration — guided bedside / v0.8.1
+
+**User feedback:** v0.8 felt unsmooth and required too many inspection clicks; device voice was inaudible on Rafael's phone. This iteration replaces navigation choices with short preceptor questions and five meaningful decisions. Explicit assessment/recheck choices obtain the named checks; automatic close-up montages present those findings. HELP, local retry, medication checks, historical urine, earlier modes and saves remain intact.
+
+**Implemented locally:** `story-guide.js` wraps the unchanged engine/save. UI includes Start with voice + sound / Play quietly, narrated questions, subtle UI cues, a volume slider, pause/resume and presentation skip. Narration is bundled generated MP3 audio rather than dependent on device speech synthesis. Seven generated question clips are bundled (about 423 KB total); no external speech service is required during play.
+
+**Tested:** 173/173 checks and all 24 browser-module syntax checks pass. Independent QA completed the five-choice compact encounter and resumed/finished the larger viewport, with no page overflow and 44px controls. Montage auto-advance, HELP/pause/reload interruption, local retries, skip, replay and old Pocket progress were checked. Media playback reached readyState 4, advanced currentTime and ended; mute, replay and volume controls were exercised. MP3 decoding/non-silence checks passed. This does not prove audible output on a physical iPhone. See [playtest](team/guided-story-playtest.md) and [clinical review](team/guided-story-clinical.md).
+
+**Owners:** root integrates UI, sound controls, cache and release; engine agent owns guide/tests; audio agent owns player/assets/tests; clinical agent reviews abstraction/sequence; QA agent tests independently. All four agent assignments are complete. No new patient scenarios or treatment recommendations are added. Entropy Quest remains untouched.
+
+**Status:** candidate is not yet deployed. v0.8 below remains the verified live release. Actual iPhone audibility and enjoyment require Rafael's pass after browser playback/layout verification.
+
+## Prior iteration — cinematic bedside / v0.8.0
 
 **Implemented, merged and deployed:** first complete decision encounter through [PR #6](https://github.com/rgallardomc-ui/SHIFT-ICU/pull/6), game/merge commit `44657535ad430caedaf87b5dd728cc232bd5f79b`, based on fresh main `4288d0f306330b368d3405c9642f6e11841f14c8`. Default / `#story` entry uses original animated bedside art, clear choices, camera close-ups, dialogue and optional device narration. Report focus and assessment order are selectable; local corrective responses retain progress. No locomotion, hidden nested inspection panels, idle-time physiology or speed score.
 
