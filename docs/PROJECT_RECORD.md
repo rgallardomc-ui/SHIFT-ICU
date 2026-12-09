@@ -2,7 +2,21 @@
 
 By Rafael Gallardo, RN. Updated December 9, 2026.
 
-## Current iteration — situation-only entry / v0.8.2
+## Current development — preceptor app / v0.9 prototype
+
+**Approved direction:** a first-year learner accompanies a supportive preceptor. Quick Tips use chat, original animated diagrams, short decisions and explanations. Mistakes are intercepted before any unsafe act. The supplied video informed pacing/visual vocabulary, not copied narration or artwork. This is an original fictional learning product, not an HCA-branded or approved app.
+
+**Implemented:** Expo SDK58 / React Native source in `mobile/`; one three-decision urine-output report lesson with Maya. Learner replies become messages; correct responses transition to explanations and automatically progress after reading time. Wrong answers explain and allow retry without care enactment. Ask Maya, pause, replay, reduced motion, sources, independent saved progress and optional device speech are included. The deployed v0.8.2 `dist/` tree and existing keys remain unchanged.
+
+**Tests:** 183/183 root checks (10 new progression/restore tests) pass. Expo web export and native iOS Hermes bundle export pass. Independent browser QA verified initial 390×844 layout, compact 320×568 bounds/targets, local wrong-answer retry into explanation, pause/settings and reduced-motion toggle. It found coaching above the compact scroll position; root fixed scroll reset, hid decoration on retry and retained case context, then both web/iOS exports passed again. Final visual retest, full UI completion/resume and timer-return tests remain pending: browser URL policy blocked the local preview after a rebuild removed its temporary fixture; restoring it did not clear the browser block. No alternate-route bypass attempted. Pure progression/restore tests pass. Native iPhone loading/audibility, actual comfort/enjoyment and educator approval remain unverified. Device speech on iPhone needs Silent Mode off; all text is retained.
+
+**Owners:** root—UI, integration, preview and source preservation; engine agent—pure state/tests (complete); clinical agent—lesson/primary-source review (complete); QA agent—independent viewport playtest (partial due to browser policy block). See [clinical review](team/quick-tip-clinical.md) and [playtest](team/quick-tip-playtest.md).
+
+**Preview blocker:** automatic approval review rejected Expo Snack `saveAsync`, because publishing uploads the new source/dependency metadata to Expo. No saved Snack URL exists. Explicit approval for that specific source publication is needed; finish testable work before asking. Do not claim a connected Expo preview or deployed app. Existing GitHub repository publication remains authorized. No background publication promise.
+
+**Next milestone:** get this one lesson into Rafael’s Expo Go and evaluate the conversation/visual format before building more topics or a year-long curriculum.
+
+## Prior deployed iteration — situation-only entry / v0.8.2
 
 **User direction:** no arrows, walking or station navigation. Walk through quick case questions together, guided by the situation.
 
