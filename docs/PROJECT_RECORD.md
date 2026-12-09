@@ -12,7 +12,9 @@ By Rafael Gallardo, RN. Updated December 9, 2026.
 
 **Owners:** root—UI, integration, preview and source preservation; engine agent—pure state/tests (complete); clinical agent—lesson/primary-source review (complete); QA agent—independent viewport playtest (partial due to browser policy block). See [clinical review](team/quick-tip-clinical.md) and [playtest](team/quick-tip-playtest.md).
 
-**Preview blocker:** automatic approval review rejected Expo Snack `saveAsync`, because publishing uploads the new source/dependency metadata to Expo. No saved Snack URL exists. Explicit approval for that specific source publication is needed; finish testable work before asking. Do not claim a connected Expo preview or deployed app. Existing GitHub repository publication remains authorized. No background publication promise.
+**Published Expo preview — December 9, 2026:** Rafael explicitly approved source publication after the initial automatic-review block. Saved anonymously through the official Snack SDK: https://snack.expo.dev/R8sCyadxNvfbWEmfU1iws . SDK58 dependencies resolved. This is a public prototype preview, not an App Store release or a Pages deployment. Source remains on `preceptor-app-v0.9`; deployed v0.8.2 is unchanged.
+
+**Hosted verification:** root completed all three decisions in the saved Snack web preview, including wrong-answer interception/retry, correct-answer animated explanations, pause/resume, automatic completion and replay to question 1. The compact retry now retains case context. Snack reported no errors and five warnings; warnings were not individually investigated. This closes the prior full-flow browser gap, but does not establish physical iPhone loading, audibility, comfort or clinical validation. Run on device exposes an Expo Go QR/link; iOS uses the system Camera rather than an in-app QR scanner.
 
 **Next milestone:** get this one lesson into Rafael’s Expo Go and evaluate the conversation/visual format before building more topics or a year-long curriculum.
 
