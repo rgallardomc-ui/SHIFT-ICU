@@ -10,30 +10,30 @@ export function guidedView(s){
   if(s.phase==='report'||s.phase==='observe'){
     question=s.phase==='report'?'Evelyn is harder to wake. What do we do first?':'We have some findings. What should we check next?';
     choices=[
-      choice('guided-assess',null,s.phase==='report'?'Call help + assess Evelyn':'Call help + finish the assessment','Responsiveness, airway/breathing, perfusion + validate BP'),
-      choice('decide','wait-line','Prepare the A-line first','Consider what Evelyn needs immediately.')
+      choice('guided-assess',null,s.phase==='report'?'Check her now and call for help':'Finish checking her with the team','Check responsiveness, airway/breathing, perfusion and repeat BP.'),
+      choice('decide','wait-line','Get the A-line ready first','Consider what Evelyn needs immediately.')
     ];
   }else if(s.phase==='decision'){
     question='Repeat MAP 54, drowsy, cool hands. What matters most now?';
     choices=[
-      choice('decide','support','Escalate + prepare ordered support','Use the findings and the active prescription.'),
-      choice('decide','wait-line','Prepare the A-line first','Does monitoring address the immediate need?'),
-      choice('decide','watch','Wait and observe','Consider all the bedside findings.')
+      choice('decide','support','She needs the team and ordered support now','Use the findings and the active prescription.'),
+      choice('decide','wait-line','Get the A-line ready first','Does monitoring address the immediate need?'),
+      choice('decide','watch','Let’s wait and see if she improves','Consider all the bedside findings.')
     ];
   }else if(s.phase==='response'){
     question='Before we start, what needs to match?';
-    choices=[choice('respond','verify-start','Verify all checks + start support','Patient/allergy/Rx · premix · systemic IV/site · locked pump')];
+    choices=[choice('respond','verify-start','The patient, prescription, medication and IV','I verify all four checks, then start the ordered support.')];
   }else if(s.phase==='reassess'){
     question='Support is running. How do we know how she is doing?';
     choices=[
-      choice('guided-recheck',null,'Check patient, IV site + BP/HR','Obtain fresh bedside and pressure findings.'),
-      choice('guided-assume',null,'Assume she is improving','Does starting support establish its effect?')
+      choice('guided-recheck',null,'Reassess her and obtain a fresh pressure','Check her response, IV site and new BP/HR.'),
+      choice('guided-assume',null,'Starting support means she is improving','Does starting support establish its effect?')
     ];
   }else if(s.phase==='handoff'){
     question='MAP 66. Can we call this resolved?';
     choices=[
-      choice('finish','continue','No — continue support + team review','Hand off the ongoing checks and plan.'),
-      choice('finish','resolved','Yes — MAP is above 65','Is one improved pressure enough?')
+      choice('finish','continue','No. Keep supporting her and reassessing','Hand off the ongoing checks and plan.'),
+      choice('finish','resolved','Yes. Her MAP is above 65','Is one improved pressure enough?')
     ];
   }else if(s.phase==='complete')question='What continues after handoff?';
   const line={

@@ -1,8 +1,8 @@
 # SHIFT: ICU
 
-A nursing game created by **Rafael Gallardo, RN**. Version 0.8.1 guides you through five decisions with a preceptor, automatic assessment close-ups and bundled narration. It opens with a cinematic bedside story: hear report, choose what to inspect, see the camera focus on Evelyn or equipment, decide the priority, verify prescribed support and obtain the response. The patient stays visible; no movement or nested inspection menus are needed. A sound-start gesture, volume control, quiet option, pause, reduced motion and separate story save are included.
+A nursing game created by **Rafael Gallardo, RN**. Version 0.8.2 guides you through five decisions with a preceptor, automatic assessment close-ups and bundled narration. It opens with a cinematic bedside story: hear report, answer a short question, see the camera focus on Evelyn or equipment, decide the priority, verify prescribed support and obtain the response. The patient stays visible; no movement or nested inspection menus are needed. A sound-start gesture, volume control, quiet option, pause, reduced motion and separate story save are included.
 
-**Release status:** v0.8.1 is deployed and verified. [Play the cinematic bedside encounter](https://rgallardomc-ui.github.io/SHIFT-ICU/?v=0.8.1#story). See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. The physical A-line episode remains at `#pocket`; older hospital and rhythm modes and their saves remain available.
+**Release status:** v0.8.2 is implemented; publication verification pending. [Play the cinematic bedside encounter](https://rgallardomc-ui.github.io/SHIFT-ICU/?v=0.8.2#story). See [PROJECT_RECORD](docs/PROJECT_RECORD.md) for current test and publication evidence. Every entry link, including old mode bookmarks, now opens the guided case. Walking-mode links and arrow icons are removed. Earlier source and saves are archived and retained.
 
 ## Source and deployment status
 
@@ -17,7 +17,7 @@ GitHub is the source of truth. Retrieve current `main` and preserve the pending
 branch work before future edits. Pages deployments are manual; a source commit
 alone does not update the playable game.
 
-## Pocket Bedside — 0.7 physical setup
+## Archived Pocket Bedside — 0.7 physical setup
 
 - One portrait viewport: patient, pump and tray stay close. Drag to move; release
   to stop, or tap a station. No D-pad or required typing.
@@ -36,7 +36,7 @@ implemented, browser-tested and deployed.
 
 ## Earlier controller prototype — 0.5
 
-Use **Play a short shift** on the home screen, or `/#quick` after deployment.
+Historical controls below document the archived prototype; current entry links open the guided case.
 The first slice adapts existing Delta `cabg-recovery`, with one compact ward and
 no admission / IV / pharmacy interruptions. The 3–5 minute label is a design
 target, not a validated session-length guarantee. No forced idle time is added.

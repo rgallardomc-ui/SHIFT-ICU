@@ -18,7 +18,7 @@ test('guided encounter finishes through five explicit decisions without camera-d
 });
 test('initial question makes the bundled intent explicit and records all four obtained observations immediately',()=>{
   const s=createStoryRun(),view=guidedView(s),c=view.choices.find(x=>x.action==='guided-assess');
-  assert.match(c.label,/Call help/);assert.match(c.hint,/Responsiveness/);assert.match(c.hint,/airway\/breathing/);assert.match(c.hint,/perfusion/);assert.match(c.hint,/validate BP/);
+  assert.match(c.label,/call for help/i);assert.match(c.hint,/responsiveness/i);assert.match(c.hint,/airway\/breathing/);assert.match(c.hint,/perfusion/);assert.match(c.hint,/repeat BP/);
   const result=act(s,'guided-assess');assert.equal(s.help,true);assert.equal(s.focus,'patient');assert.equal(s.phase,'decision');
   assert.deepEqual(s.observed,STORY_INSPECTIONS.map(x=>x.id));assert.equal(s.support,false);assert.equal(s.plan,false);assert.equal(s.verified,false);
   assert.equal(result.frames.length,4);assert.deepEqual(result.frames.map(x=>x.camera),['face','chest','wide','monitor']);
@@ -34,7 +34,7 @@ test('presentation snapshots are detached and skipping all frames retains alread
 test('old partially observed saves retain focus and accepted work; guided assessment only obtains missing checks',()=>{
   const old=createStoryRun();storyAction(old,'focus','orders');storyAction(old,'inspect','pressure');storyAction(old,'inspect','mental');
   const s=restoreStoryRun(JSON.parse(JSON.stringify(old))),history=s.history.map(x=>({...x}));
-  assert.equal(guidedView(s).choices.find(x=>x.action==='guided-assess').label,'Call help + finish the assessment');
+  assert.equal(guidedView(s).choices.find(x=>x.action==='guided-assess').label,'Finish checking her with the team');
   const result=act(s,'guided-assess');assert.equal(s.focus,'orders');assert.equal(s.help,true);assert.equal(s.phase,'decision');
   assert.equal(result.frames.length,2);assert.deepEqual(result.frames.map(x=>x.camera),['chest','wide']);
   assert.deepEqual(s.history.slice(0,history.length),history);assert.equal(s.history.filter(x=>x.action==='inspect'&&x.value==='pressure').length,1);
@@ -67,7 +67,7 @@ test('verification question keeps every case check visible and removes redundant
 });
 test('guided recheck obtains patient and pressure together while presentation preserves their separate evidence',()=>{
   const s=supported(),choice=guidedView(s).choices.find(x=>x.action==='guided-recheck');
-  assert.match(choice.label,/patient, IV site \+ BP\/HR/);const result=act(s,'guided-recheck');
+  assert.match(choice.label,/Reassess/);assert.match(choice.hint,/IV site/);assert.match(choice.hint,/BP\/HR/);const result=act(s,'guided-recheck');
   assert.equal(result.frames.length,2);assert.equal(s.phase,'handoff');assert.deepEqual(s.reassessed,['patient','pressure']);
   assert.deepEqual(result.frames[0].vitals,{MAP:54,HR:118,UO:18});assert.equal(result.frames[0].patientState,'more-responsive');
   assert.deepEqual(result.frames[1].vitals,{MAP:66,HR:106,UO:18});assert.equal(result.frames[1].vitalsLabel,'OBTAINED RECHECK');

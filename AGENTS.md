@@ -122,3 +122,8 @@ Keep it separate from `rgallardomc-ui/Entropy-Game`, which is a visual reference
 - Rafael found v0.8's inspection menus too click-heavy and device narration silent. Keep one preceptor question at a time, five meaningful decisions, and automatic presentation of the explicitly selected assessment/recheck bundles.
 - `story-guide.js` wraps the unchanged story engine/save format. Montage snapshots are already-obtained findings; timers, skip, sound and camera controls never perform clinical actions. Pause/cancellation retain all acquired work.
 - Bundled MP3 narration replaces device-only speech. Unlock sound through the start gesture, handle playback failure visibly, retain a quiet option and volume control. Do not equate desktop media progression with audible output on Rafael's iPhone.
+
+## Situation-only entry / v0.8.2
+
+- Rafael explicitly rejected arrows and walking again. All historical entry hashes now open the guided case. Remove old-mode links from story pause/completion; preserve legacy source and saves as archived material, without exposing movement in the active product.
+- Choices are spoken answers to one preceptor question, with no navigation arrow icons. Use the scene to present consequences automatically; do not add station selection or exploration back.
